@@ -1,0 +1,2 @@
+Este é um arquivo de teste que será compactado pela biblioteca zlib.
+A compactação zlib é eficiente e usa algoritmos padrão.

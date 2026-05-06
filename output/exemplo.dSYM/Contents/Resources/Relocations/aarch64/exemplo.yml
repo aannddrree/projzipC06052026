@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/andreluizdasilva/Documents/projzipC06052026/output/exemplo'
+relocations:     []
+...
